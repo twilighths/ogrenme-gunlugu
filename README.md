@@ -6,3 +6,4 @@ Bu depo, bilgisayar mühendisliği eğitimim boyunca öğrendiğim programlama k
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 09.12.2026 | C++ Linked List | [linked-list.md](listeler/linked-list.md) |
